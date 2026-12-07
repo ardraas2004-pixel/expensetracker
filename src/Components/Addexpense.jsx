@@ -1,5 +1,4 @@
 import { Box, TextField, Typography } from '@mui/material'
-import { grey } from '@mui/material/colors'
 import axios from 'axios'
 import React, { useState } from 'react'
 import { toast } from 'react-toastify'
@@ -10,7 +9,7 @@ const Addexpense = () => {
 
     const addexpense =async()=>{
         try {
-            let apiResponse=await axios.post('http://localhost:3000/expenses',)
+            let apiResponse=await axios.post('https://expensebe-1.onrender.com/expenses',)
             console.log(apiResponse)
             expense()
             toast.success('expense added sucessfully')
